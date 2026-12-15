@@ -1,29 +1,57 @@
+
 <!DOCTYPE html>
 <html lang="uk">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>Veronika Nysynets — графічний дизайнер</title>
+
   <meta
     name="description"
     content="Створюю дизайн, який говорить за вас. Фірмовий стиль, логотипи, друкована продукція та дизайн для соцмереж."
   >
 
-  <!-- Preload головного зображення для швидкого LCP -->
-  <link rel="preload" as="image" href="assets/img/hero.webp" fetchpriority="high">
-
-  <!-- Google Fonts (неблокуюче підключення) -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Unbounded:wght@700&display=swap"
-    rel="stylesheet"
-    media="print"
-    onload="this.media='all'"
-  >
 
-  <!-- Зібраний Tailwind CSS (замість CDN) + основні стилі -->
-  <link rel="stylesheet" href="css/tailwind.css">
+  <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Unbounded:wght@700&display=swap"
+  rel="stylesheet"
+  media="print"
+  onload="this.media='all'"
+>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: 'var(--paper)',
+            surface: 'var(--surface)',
+            sand: 'var(--sand)',
+            mute: 'var(--mute)',
+            ink: 'var(--ink)',
+            line: 'var(--line)',
+            dim: 'var(--dim)'
+          },
+
+          fontFamily: {
+            sans: ['Inter', 'Helvetica Neue', 'Arial', 'sans-serif'],
+            head: ['Unbounded', 'Inter', 'sans-serif'],
+            script: ['ALS Script', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Main CSS -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 
