@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terra Coffee — Сезонні кампанії — Veronika Nysynets</title>
+  <meta name="description" content="Серії візуалів для акцій та нових позицій меню кав'ярні Terra Coffee: пости, каруселі та сторіз.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: 'var(--paper)',
+            surface: 'var(--surface)',
+            sand: 'var(--sand)',
+            mute: 'var(--mute)',
+            ink: 'var(--ink)',
+            line: 'var(--line)',
+            dim: 'var(--dim)'
+          },
+          fontFamily: {
+            sans: ['Inter', 'Helvetica Neue', 'Arial', 'sans-serif'],
+            head: ['Unbounded', 'Inter', 'sans-serif'],
+            script: ['ALS Script', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-paper font-sans text-sm leading-relaxed text-ink">
+
+  <!-- HEADER -->
+  <header class="site-header sticky top-0 z-50 border-b border-line">
+    <div class="mx-auto flex h-[60px] w-full max-w-[1200px] items-center justify-between gap-6 px-4 sm:px-6 md:h-[72px]">
+
+      <a href="index.html" class="font-script text-[28px] leading-none" aria-label="Veronika Nysynets">
+        Veronika Nysynets
+      </a>
+
+      <nav class="hidden gap-7 text-xs text-mute md:flex" aria-label="Головна навігація">
+        <a href="index.html" class="transition-colors hover:text-ink">Головна</a>
+        <a href="about.html" class="transition-colors hover:text-ink">Про мене</a>
+        <a href="works.html" class="text-ink" aria-current="page">Портфоліо</a>
+        <a href="services.html" class="transition-colors hover:text-ink">Послуги</a>
+        <a href="#contacts" class="transition-colors hover:text-ink">Контакти</a>
+      </nav>
+
+      <a href="#contacts" class="hidden items-center gap-2.5 border border-ink px-4 py-[11px] text-xs font-medium leading-none transition-colors hover:bg-surface md:inline-flex">
+        Обговорити проєкт <span aria-hidden="true">↗</span>
+      </a>
+
+      <div class="mobile-menu md:hidden">
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="burger-button" aria-label="Відкрити або закрити меню">
+          <span></span>
+          <span></span>
+        </label>
+        <nav class="mobile-nav" aria-label="Мобільна навігація">
+          <a href="index.html" class="mobile-nav-link">Головна</a>
+          <a href="about.html" class="mobile-nav-link">Про мене</a>
+          <a href="works.html" class="mobile-nav-link" aria-current="page">Портфоліо</a>
+          <a href="services.html" class="mobile-nav-link">Послуги</a>
+          <a href="#contacts" class="mobile-nav-link">Контакти</a>
+          <a href="#contacts" class="mobile-nav-cta">
+            Обговорити проєкт <span aria-hidden="true">↗</span>
+          </a>
+        </nav>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- PROJECT HEAD -->
+    <section class="py-10 md:pb-12 md:pt-[72px]">
+      <div class="mx-auto grid w-full max-w-[1200px] items-end gap-10 px-4 sm:px-6 md:grid-cols-[1.6fr_1fr]">
+
+        <div>
+          <nav class="mb-6 text-[11px] text-mute" aria-label="Хлібні крихти">
+            <a href="works.html" class="hover:text-ink">Портфоліо</a>
+            <span aria-hidden="true">/</span>
+            <a href="social.html" class="hover:text-ink">Дизайн для соціальних мереж</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-ink">Terra Coffee · Сезонні кампанії</span>
+          </nav>
+
+          <p class="mb-5 text-[11px] uppercase tracking-[.14em] text-mute before:content-['▪_']">
+            Соціальні мережі · 2024
+          </p>
+
+          <h1 class="max-w-[900px] font-head text-[clamp(26px,4.2vw,52px)] font-bold leading-[1.12] tracking-[-.03em]">
+            Terra Coffee
+            <span class="text-mute">// Сезонні кампанії</span>
+          </h1>
+
+          <p class="mt-5 max-w-[520px] text-mute">
+            Серії візуалів для акцій та нових позицій меню: пости, каруселі
+            й сторіз, що тримають єдиний стиль протягом усього сезону.
+          </p>
+        </div>
+
+        <dl class="border border-line bg-surface text-xs">
+          <div class="flex justify-between gap-4 border-b border-line px-4 py-2.5">
+            <dt class="text-mute">Клієнт</dt><dd class="font-medium">Terra Coffee</dd>
+          </div>
+          <div class="flex justify-between gap-4 border-b border-line px-4 py-2.5">
+            <dt class="text-mute">Рік</dt><dd class="font-medium">2024</dd>
+          </div>
+          <div class="flex justify-between gap-4 border-b border-line px-4 py-2.5">
+            <dt class="text-mute">Тривалість</dt><dd class="font-medium">3 тижні на кампанію</dd>
+          </div>
+          <div class="flex justify-between gap-4 border-b border-line px-4 py-2.5">
+            <dt class="text-mute">Формат</dt><dd class="font-medium">Figma, PNG, MP4</dd>
+          </div>
+          <div class="flex justify-between gap-4 px-4 py-2.5">
+            <dt class="text-mute">Роль</dt><dd class="font-medium">Дизайн, шаблони</dd>
+          </div>
+        </dl>
+
+      </div>
+    </section>
+
+    <!-- COVER IMAGE -->
+    <section class="border-b border-line pb-14 md:pb-20">
+      <div class="mx-auto w-full max-w-[1200px] px-4 sm:px-6">
+        <figure>
+          <!-- Замініть блок нижче на фото:
+          <img src="assets/img/terra-seasonal/cover.jpg" alt="Сезонні кампанії Terra Coffee у соцмережах" class="aspect-[16/9] w-full object-cover"> -->
+          <div class="grid aspect-[16/9] place-items-center bg-sand p-4 text-center font-head text-[clamp(16px,2.4vw,28px)] font-bold">
+            TERRA COFFEE · СЕЗОННІ КАМПАНІЇ
+          </div>
+          <figcaption class="mt-3 text-[11px] text-mute">Огляд серії: пости, каруселі та сторіз</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- TASK / SOLUTION / RESULT -->
+    <section class="border-b border-line py-14 md:py-20">
+      <div class="mx-auto grid w-full max-w-[1200px] gap-10 px-4 sm:px-6 md:grid-cols-3 md:gap-14">
+
+        <div>
+          <h2 class="mb-4 border-b border-ink pb-3 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Завдання</h2>
+          <p class="text-mute">
+            Створити візуальну систему для регулярних акцій і нових позицій
+            меню, яка щоразу виглядає свіжо, але одразу впізнається як Terra Coffee.
+            Матеріали мають швидко адаптуватися під пост, карусель і сторіз.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="mb-4 border-b border-ink pb-3 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Рішення</h2>
+          <p class="text-mute">
+            Єдина модульна сітка та набір шаблонів у Figma. Кожен сезон має
+            власний акцентний колір із основної палітри, а типографіка й
+            композиція залишаються незмінними: змінюються лише настрій і продукт.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="mb-4 border-b border-ink pb-3 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Результат</h2>
+          <p class="text-mute">
+            Команда кав'ярні випускає нову серію публікацій за один день,
+            не залучаючи дизайнера. Стрічка виглядає цілісно, а акції
+            легко відрізнити від звичайних дописів.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEASONS -->
+    <section class="border-b border-line py-14 md:py-20">
+      <div class="mx-auto w-full max-w-[1200px] px-4 sm:px-6">
+
+        <div class="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <h2 class="font-head text-[clamp(24px,3.2vw,34px)] font-bold leading-tight tracking-[-.02em]">
+            Сезонна система
+          </h2>
+          <p class="text-xs text-mute">Один шаблон, чотири настрої</p>
+        </div>
+
+        <div class="grid grid-cols-2 border border-line md:grid-cols-4">
+
+          <div class="border-b border-r border-line md:border-b-0">
+            <div class="h-28 md:h-40" style="background:#c9a27a"></div>
+            <div class="p-3 text-xs"><strong class="block font-medium">Осінь</strong><span class="text-mute">Гарбузовий латте · Карамель</span></div>
+          </div>
+          <div class="border-b border-line md:border-b-0 md:border-r">
+            <div class="h-28 md:h-40" style="background:#3b2a20"></div>
+            <div class="p-3 text-xs"><strong class="block font-medium">Зима</strong><span class="text-mute">Святкове меню · Еспресо</span></div>
+          </div>
+          <div class="border-r border-line">
+            <div class="h-28 md:h-40" style="background:#5e6b4e"></div>
+            <div class="p-3 text-xs"><strong class="block font-medium">Весна</strong><span class="text-mute">Матча та лимонади · Олива</span></div>
+          </div>
+          <div>
+            <div class="h-28 md:h-40" style="background:#8a5a3c"></div>
+            <div class="p-3 text-xs"><strong class="block font-medium">Літо</strong><span class="text-mute">Холодна кава · Терракота</span></div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="bg-surface py-14 md:py-20">
+      <div class="mx-auto w-full max-w-[1200px] px-4 sm:px-6">
+
+        <div class="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <h2 class="font-head text-[clamp(24px,3.2vw,34px)] font-bold leading-tight tracking-[-.02em]">
+            Кампанії в застосуванні
+          </h2>
+          <p class="text-xs text-mute">6 зображень</p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2">
+
+          <figure class="md:col-span-2">
+            <div class="grid aspect-[21/9] place-items-center bg-sand p-4 text-center font-head text-[clamp(13px,1.6vw,18px)] font-bold">
+              ОСІННЯ КАМПАНІЯ — СТРІЧКА
+            </div>
+            <figcaption class="mt-3 text-[11px] text-mute">Серія постів для запуску сезонного меню</figcaption>
+          </figure>
+
+          <figure>
+            <div class="grid aspect-[4/5] place-items-center bg-sand p-4 text-center font-head text-[clamp(13px,1.6vw,18px)] font-bold">
+              КАРУСЕЛЬ
+            </div>
+            <figcaption class="mt-3 text-[11px] text-mute">Карусель «Нова позиція меню»</figcaption>
+          </figure>
+
+          <figure>
+            <div class="grid aspect-[4/5] place-items-center bg-sand p-4 text-center font-head text-[clamp(13px,1.6vw,18px)] font-bold">
+              СТОРІЗ
+            </div>
+            <figcaption class="mt-3 text-[11px] text-mute">Сторіз для акцій та анонсів</figcaption>
+          </figure>
+
+          <figure>
+            <div class="grid aspect-[4/3] place-items-center bg-sand p-4 text-center font-head text-[clamp(13px,1.6vw,18px)] font-bold">
+              АКЦІЇ
+            </div>
+            <figcaption class="mt-3 text-[11px] text-mute">Шаблони для знижок і спецпропозицій</figcaption>
+          </figure>
+
+          <figure>
+            <div class="grid aspect-[4/3] place-items-center bg-sand p-4 text-center font-head text-[clamp(13px,1.6vw,18px)] font-bold">
+              ШАБЛОНИ FIGMA
+            </div>
+            <figcaption class="mt-3 text-[11px] text-mute">Бібліотека шаблонів для команди</figcaption>
+          </figure>
+
+          <figure class="md:col-span-2">
+            <div class="grid aspect-[21/9] place-items-center bg-sand p-4 text-center font-head text-[clamp(13px,1.6vw,18px)] font-bold">
+              ПРОФІЛЬ ІНСТАГРАМ
+            </div>
+            <figcaption class="mt-3 text-[11px] text-mute">Сітка профілю з усіх чотирьох сезонів</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT NAVIGATION -->
+    <section class="border-b border-line py-10 md:py-14">
+      <div class="mx-auto grid w-full max-w-[1200px] gap-4 px-4 sm:grid-cols-2 sm:px-6">
+
+        <a href="social.html" class="flex items-center gap-4 border border-line bg-paper p-5 transition-colors hover:border-ink">
+          <span aria-hidden="true">←</span>
+          <span>
+            <span class="mb-1 block text-[11px] text-mute">Назад до категорії</span>
+            <span class="font-head text-[13px] font-bold leading-snug">Дизайн для соціальних мереж</span>
+          </span>
+        </a>
+
+        <a href="project-terra-coffee.html" class="flex items-center justify-between gap-4 border border-line bg-paper p-5 transition-colors hover:border-ink">
+          <span>
+            <span class="mb-1 block text-[11px] text-mute">Пов'язаний проєкт</span>
+            <span class="font-head text-[13px] font-bold leading-snug">Terra Coffee · Бренд і пакування</span>
+          </span>
+          <span aria-hidden="true">→</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contacts" class="bg-ink py-16 text-center text-paper md:py-24">
+      <div class="mx-auto flex w-full max-w-[1200px] flex-col items-center px-4 sm:px-6">
+
+        <p class="mb-5 text-[11px] uppercase tracking-[.14em] text-dim before:content-['▪_']">Контакти</p>
+
+        <h2 class="max-w-[900px] font-head text-[clamp(26px,4.4vw,52px)] font-bold leading-[1.1] tracking-[-.03em]">
+          Потрібен єдиний стиль для <span class="text-dim">соцмереж?</span>
+        </h2>
+
+        <p class="mb-8 mt-6 max-w-[420px] text-dim">
+          Розкажіть про проєкт — відповім протягом одного робочого дня.
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="services.html#order" class="inline-flex items-center gap-2.5 border border-paper bg-paper px-[22px] py-3.5 text-[13px] font-medium leading-none text-ink transition-colors hover:border-sand hover:bg-sand">
+            Залишити заявку <span aria-hidden="true">→</span>
+          </a>
+          <a href="mailto:hello@example.com" class="inline-flex items-center gap-2.5 border border-[#5c5851] px-[22px] py-3.5 text-[13px] font-medium leading-none text-paper transition-colors hover:border-paper">
+            Написати листа
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-line pb-6 pt-14">
+    <div class="mx-auto grid w-full max-w-[1200px] gap-10 px-4 pb-10 sm:grid-cols-2 sm:px-6 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr]">
+
+      <div>
+        <a href="index.html" class="font-script text-[28px] leading-none">Veronika Nysynets</a>
+        <p class="mt-3 max-w-[280px] text-xs text-mute">
+          Графічний дизайн для брендів, які цінують ясність і характер.
+        </p>
+      </div>
+
+      <nav class="flex flex-col gap-2 text-xs" aria-label="Розділи">
+        <h4 class="mb-2 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Розділи</h4>
+        <a href="index.html" class="hover:underline">Головна</a>
+        <a href="about.html" class="hover:underline">Про мене</a>
+        <a href="works.html" class="hover:underline">Портфоліо</a>
+        <a href="services.html" class="hover:underline">Послуги</a>
+        <a href="#contacts" class="hover:underline">Контакти</a>
+      </nav>
+
+      <div class="flex flex-col gap-2 text-xs">
+        <h4 class="mb-2 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Контакти</h4>
+        <a href="mailto:hello@example.com" class="hover:underline">hello@example.com</a>
+        <a href="tel:+380000000000" class="hover:underline">+38 (000) 000 00 00</a>
+        <span>Київ, Україна</span>
+      </div>
+
+      <div class="flex flex-col gap-2 text-xs">
+        <h4 class="mb-2 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Соцмережі</h4>
+        <a href="#" class="flex items-center justify-between border border-line px-3 py-2 transition-colors hover:border-ink">Instagram <span aria-hidden="true">↗</span></a>
+        <a href="#" class="flex items-center justify-between border border-line px-3 py-2 transition-colors hover:border-ink">Behance <span aria-hidden="true">↗</span></a>
+        <a href="#" class="flex items-center justify-between border border-line px-3 py-2 transition-colors hover:border-ink">Telegram <span aria-hidden="true">↗</span></a>
+      </div>
+
+    </div>
+
+    <div class="mx-auto flex w-full max-w-[1200px] flex-wrap justify-between gap-4 border-t border-line px-4 pt-5 text-[11px] text-mute sm:px-6">
+      <span>© 2026 Veronika Nysynets. Усі права захищено.</span>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>

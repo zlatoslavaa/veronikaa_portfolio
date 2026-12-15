@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Про мене — Veronika Nysynets</title>
+  <meta name="description" content="Дизайн як мова чистої структури та сенсу. Принципи роботи, компетенції, інструменти та ключові етапи кар'єри.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tailwind configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: 'var(--paper)',
+            surface: 'var(--surface)',
+            sand: 'var(--sand)',
+            mute: 'var(--mute)',
+            ink: 'var(--ink)',
+            line: 'var(--line)',
+            dim: 'var(--dim)'
+          },
+
+          fontFamily: {
+            sans: ['Inter', 'Helvetica Neue', 'Arial', 'sans-serif'],
+            head: ['Unbounded', 'Inter', 'sans-serif'],
+            script: ['ALS Script', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-paper font-sans text-sm leading-relaxed text-ink">
+
+  <!-- HEADER -->
+<header class="site-header sticky top-0 z-50 border-b border-line">
+
+  <div class="mx-auto flex h-[60px] w-full max-w-[1200px] items-center justify-between gap-6 px-4 sm:px-6 md:h-[72px]">
+
+    <!-- LOGO -->
+    <a
+      href="index.html"
+      class="font-script text-[28px] leading-none"
+      aria-label="Veronika Nysynets"
+    >
+      Veronika Nysynets
+    </a>
+
+    <!-- DESKTOP NAVIGATION -->
+    <nav
+      class="hidden gap-7 text-xs text-mute md:flex"
+      aria-label="Головна навігація"
+    >
+      <a href="index.html" class="transition-colors hover:text-ink">Головна</a>
+      <a href="about.html" class="transition-colors hover:text-ink">Про мене</a>
+      <a href="works.html" class="transition-colors hover:text-ink">Портфоліо</a>
+      <a href="services.html" class="transition-colors hover:text-ink">Послуги</a>
+      <a href="#contacts" class="transition-colors hover:text-ink">Контакти</a>
+    </nav>
+
+    <!-- DESKTOP CTA -->
+    <a
+      href="#contacts"
+      class="hidden items-center gap-2.5 border border-ink px-4 py-[11px] text-xs font-medium leading-none transition-colors hover:bg-surface md:inline-flex"
+    >
+      Обговорити проєкт
+      <span aria-hidden="true">↗</span>
+    </a>
+
+    <!-- MOBILE BURGER -->
+    <div class="mobile-menu md:hidden">
+
+      <input
+        type="checkbox"
+        id="menu-toggle"
+        class="menu-toggle"
+      >
+
+      <label
+        for="menu-toggle"
+        class="burger-button"
+        aria-label="Відкрити або закрити меню"
+      >
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- MOBILE MENU -->
+      <nav class="mobile-nav" aria-label="Мобільна навігація">
+
+        <a href="index.html" class="mobile-nav-link">
+          Головна
+        </a>
+
+        <a href="about.html" class="mobile-nav-link">
+          Про мене
+        </a>
+
+        <a href="works.html" class="mobile-nav-link">
+          Портфоліо
+        </a>
+
+        <a href="services.html" class="mobile-nav-link">
+          Послуги
+        </a>
+
+        <a href="#contacts" class="mobile-nav-link">
+          Контакти
+        </a>
+
+        <a href="#contacts" class="mobile-nav-cta">
+          Обговорити проєкт
+          <span aria-hidden="true">↗</span>
+        </a>
+
+      </nav>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="border-b border-line py-10 md:pb-14 md:pt-[72px]">
+      <div class="mx-auto w-full max-w-[1200px] px-4 sm:px-6">
+        <p class="mb-5 text-[11px] uppercase tracking-[.14em] text-mute before:content-['▪_']">Про мене</p>
+        <h1 class="max-w-[900px] font-head text-[clamp(26px,4.2vw,52px)] font-bold leading-[1.12] tracking-[-.03em]">
+          Дизайн як мова чистої структури <span class="text-mute">та сенсу</span>
+        </h1>
+        <p class="mt-6 max-w-[520px] text-mute">Фундаментальна база, раціональний підхід і увага до деталей — основа кожного проєкту, від ідентичності бренду до друкованого видання.</p>
+        <ul class="mt-7 flex flex-wrap gap-2 text-[11px] text-mute">
+          <li class="rounded-full border border-line px-3 py-1.5">Графічний дизайн</li>
+          <li class="rounded-full border border-line px-3 py-1.5">Типографіка</li>
+          <li class="rounded-full border border-line px-3 py-1.5">Системи ідентичності</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="border-b border-line py-14 md:py-[72px]">
+      <div class="mx-auto grid w-full max-w-[1200px] items-start gap-10 px-4 sm:px-6 md:grid-cols-[.9fr_1.1fr] md:gap-14">
+        <div>
+          <div class="photo aspect-[4/4.2] w-full" role="img" aria-label="Портрет дизайнера">
+            <img
+              src="assets\img\hero.jpg"
+              alt="Портрет дизайнера за роботою"
+              class="h-full w-full object-cover grayscale">
+          </div>
+          <ul class="mt-5 flex flex-wrap gap-x-8 gap-y-4">
+            <li><strong class="block font-head text-[28px] font-bold leading-none tracking-[-.02em]">8+</strong><span class="text-[11px] text-mute">років досвіду</span></li>
+            <li><strong class="block font-head text-[28px] font-bold leading-none tracking-[-.02em]">60+</strong><span class="text-[11px] text-mute">проєктів</span></li>
+            <li><strong class="block font-head text-[28px] font-bold leading-none tracking-[-.02em]">100%</strong><span class="text-[11px] text-mute">залученість</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="mb-5 text-[11px] uppercase tracking-[.14em] text-mute before:content-['▪_']">Підхід</p>
+          <h2 class="mb-5 font-head text-[clamp(20px,2.4vw,28px)] font-bold leading-tight tracking-[-.02em]">Раціоналізм як ключова форма візуальної мови</h2>
+          <p class="mb-3.5 max-w-[560px] text-mute">Я вірю, що сильний дизайн виростає зі структури: сітки, ритму, контрасту та чіткої ієрархії. Прикраса без сенсу — шум, тому кожен елемент у моїх роботах має причину бути.</p>
+          <p class="mb-3.5 max-w-[560px] text-mute">Працюю зі стартапами, студіями та культурними проєктами. Починаю з аналізу завдання, формую систему рішень і доводжу її до готових носіїв.</p>
+
+          <dl class="mt-8 grid gap-4 sm:grid-cols-2">
+            <div class="border border-line bg-surface px-4 py-3.5">
+              <dt class="mb-1 text-[11px] text-mute">Локація</dt>
+              <dd class="text-[13px] font-medium">Україна</dd>
+            </div>
+            <div class="border border-line bg-surface px-4 py-3.5">
+              <dt class="mb-1 text-[11px] text-mute">Формат роботи</dt>
+              <dd class="text-[13px] font-medium">Фріланс, віддалено</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRINCIPLES -->
+    <section class="border-b border-line bg-surface py-14 md:py-20">
+      <div class="mx-auto w-full max-w-[1200px] px-4 sm:px-6">
+        <div class="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <h2 class="font-head text-[clamp(24px,3.2vw,34px)] font-bold leading-tight tracking-[-.02em]">Фундаментальні принципи роботи</h2>
+          <p class="text-xs text-mute">Чотири опори кожного проєкту</p>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="border border-line bg-paper px-5 pb-7 pt-6">
+            <span class="mb-10 block text-[11px] text-mute">01</span>
+            <h3 class="mb-3 font-head text-sm font-bold leading-snug">Рішення від структури</h3>
+            <p class="text-xs text-mute">Спершу сітка і ієрархія, потім оформлення. Форма підпорядкована змісту.</p>
+          </article>
+          <article class="border border-line bg-paper px-5 pb-7 pt-6">
+            <span class="mb-10 block text-[11px] text-mute">02</span>
+            <h3 class="mb-3 font-head text-sm font-bold leading-snug">Мова без зайвого</h3>
+            <p class="text-xs text-mute">Мінімум засобів — максимум зрозумілості. Прибираю все, що не працює на ідею.</p>
+          </article>
+          <article class="border border-line bg-paper px-5 pb-7 pt-6">
+            <span class="mb-10 block text-[11px] text-mute">03</span>
+            <h3 class="mb-3 font-head text-sm font-bold leading-snug">Послідовна система</h3>
+            <p class="text-xs text-mute">Кожен носій — частина цілого. Гайдлайн забезпечує єдність у будь-якому масштабі.</p>
+          </article>
+          <article class="border border-line bg-paper px-5 pb-7 pt-6">
+            <span class="mb-10 block text-[11px] text-mute">04</span>
+            <h3 class="mb-3 font-head text-sm font-bold leading-snug">Прозорий процес</h3>
+            <p class="text-xs text-mute">Чіткі етапи, терміни та відповідальність. Ви завжди знаєте, на якому кроці проєкт.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="border-b border-line py-14 md:py-20">
+      <div class="mx-auto w-full max-w-[1200px] px-4 sm:px-6">
+        <div class="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <h2 class="font-head text-[clamp(24px,3.2vw,34px)] font-bold leading-tight tracking-[-.02em]">Компетенції та інструменти</h2>
+          <p class="text-xs text-mute">Що я роблю і чим працюю</p>
+        </div>
+
+        <div class="grid gap-10 md:grid-cols-2 md:gap-14">
+          <div>
+            <h3 class="border-b border-ink pb-3 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Компетенції</h3>
+            <ul>
+              <li class="flex flex-col gap-0.5 border-b border-line py-4"><strong class="text-sm font-medium">Айдентика та корпоративний стиль</strong><span class="text-xs text-mute">Логотип, палітра, правила використання</span></li>
+              <li class="flex flex-col gap-0.5 border-b border-line py-4"><strong class="text-sm font-medium">Типографіка та шрифтовий дизайн</strong><span class="text-xs text-mute">Підбір, пара шрифтів, акцидентні рішення</span></li>
+              <li class="flex flex-col gap-0.5 border-b border-line py-4"><strong class="text-sm font-medium">Модульні сітки та візуальні системи</strong><span class="text-xs text-mute">Композиція, ритм і масштабованість</span></li>
+              <li class="flex flex-col gap-0.5 border-b border-line py-4"><strong class="text-sm font-medium">Дизайн-системи та цифрова ідентичність</strong><span class="text-xs text-mute">Компоненти, токени, інтерфейси</span></li>
+              <li class="flex flex-col gap-0.5 border-b border-line py-4"><strong class="text-sm font-medium">Друкована продукція (Pre-Press)</strong><span class="text-xs text-mute">Підготовка макетів до друку</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="border-b border-ink pb-3 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Інструменти</h3>
+            <ul>
+              <li class="flex items-baseline justify-between gap-4 border-b border-line py-4"><strong class="text-sm font-medium">Figma</strong><span class="text-xs text-mute">Інтерфейси, прототипи</span></li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-line py-4"><strong class="text-sm font-medium">Adobe Illustrator</strong><span class="text-xs text-mute">Логотипи, векторна графіка</span></li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-line py-4"><strong class="text-sm font-medium">Adobe InDesign</strong><span class="text-xs text-mute">Верстка, друк</span></li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-line py-4"><strong class="text-sm font-medium">Adobe Photoshop</strong><span class="text-xs text-mute">Растрова графіка, ретуш</span></li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-line py-4"><strong class="text-sm font-medium">Notion</strong><span class="text-xs text-mute">Процеси та документація</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAREER -->
+    <section class="border-b border-line bg-surface py-14 md:py-20">
+      <div class="mx-auto w-full max-w-[1200px] px-4 sm:px-6">
+        <div class="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <h2 class="font-head text-[clamp(24px,3.2vw,34px)] font-bold leading-tight tracking-[-.02em]">Ключові етапи кар'єри</h2>
+          <p class="text-xs text-mute">2015 — досі</p>
+        </div>
+
+        <div class="border-t border-ink">
+          <article class="grid gap-x-6 gap-y-2 border-b border-line py-6 sm:grid-cols-2 lg:grid-cols-[1fr_1.4fr_1fr_2fr]">
+            <span class="text-xs text-mute">2023 — дотепер</span>
+            <h3 class="font-head text-[13px] font-bold leading-snug">Незалежний графічний дизайнер</h3>
+            <p class="text-xs text-mute">Фріланс, Київ</p>
+            <p class="text-xs text-mute sm:col-span-2 lg:col-span-1">Комплексна айдентика, друковані видання та цифрові системи для компаній різного масштабу.</p>
+          </article>
+          <article class="grid gap-x-6 gap-y-2 border-b border-line py-6 sm:grid-cols-2 lg:grid-cols-[1fr_1.4fr_1fr_2fr]">
+            <span class="text-xs text-mute">2020 — 2023</span>
+            <h3 class="font-head text-[13px] font-bold leading-snug">Арт-директор</h3>
+            <p class="text-xs text-mute">Дизайн-студія</p>
+            <p class="text-xs text-mute sm:col-span-2 lg:col-span-1">Керування командою, розробка візуальної стратегії та контроль якості проєктів.</p>
+          </article>
+          <article class="grid gap-x-6 gap-y-2 border-b border-line py-6 sm:grid-cols-2 lg:grid-cols-[1fr_1.4fr_1fr_2fr]">
+            <span class="text-xs text-mute">2017 — 2020</span>
+            <h3 class="font-head text-[13px] font-bold leading-snug">Графічний дизайнер</h3>
+            <p class="text-xs text-mute">Рекламна агенція</p>
+            <p class="text-xs text-mute sm:col-span-2 lg:col-span-1">Фірмовий стиль, пакування, полотна для рекламних кампаній.</p>
+          </article>
+          <article class="grid gap-x-6 gap-y-2 border-b border-line py-6 sm:grid-cols-2 lg:grid-cols-[1fr_1.4fr_1fr_2fr]">
+            <span class="text-xs text-mute">2015 — 2017</span>
+            <h3 class="font-head text-[13px] font-bold leading-snug">Молодший дизайнер</h3>
+            <p class="text-xs text-mute">Видавництво</p>
+            <p class="text-xs text-mute sm:col-span-2 lg:col-span-1">Верстка книжок і журналів, робота з типографікою та препрес.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contacts" class="bg-ink py-16 text-center text-paper md:py-24">
+      <div class="mx-auto flex w-full max-w-[1200px] flex-col items-center px-4 sm:px-6">
+        <p class="mb-5 text-[11px] uppercase tracking-[.14em] text-dim before:content-['▪_']">Контакти</p>
+        <h2 class="max-w-[900px] font-head text-[clamp(26px,4.4vw,52px)] font-bold leading-[1.1] tracking-[-.03em]">
+          Маєте завдання, що потребує <span class="text-dim">системного</span> порядку?
+        </h2>
+        <p class="mb-8 mt-6 max-w-[420px] text-dim">Розкажіть про проєкт — відповім протягом одного робочого дня.</p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="mailto:hello@example.com" class="inline-flex items-center gap-2.5 border border-paper bg-paper px-[22px] py-3.5 text-[13px] font-medium leading-none text-ink transition-colors hover:border-sand hover:bg-sand">Написати листа <span aria-hidden="true">→</span></a>
+          <a href="#" class="inline-flex items-center gap-2.5 border border-[#5c5851] px-[22px] py-3.5 text-[13px] font-medium leading-none text-paper transition-colors hover:border-paper">Telegram</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-line pb-6 pt-14">
+    <div class="mx-auto grid w-full max-w-[1200px] gap-10 px-4 pb-10 sm:grid-cols-2 sm:px-6 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr]">
+      <div>
+        <a href="index.html" class="font-script text-[28px] leading-none">Veronika Nysynets</a>
+        <p class="mt-3 max-w-[280px] text-xs text-mute">Графічний дизайн для брендів, які цінують ясність і характер.</p>
+      </div>
+
+      <nav class="flex flex-col gap-2 text-xs" aria-label="Розділи">
+        <h4 class="mb-2 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Розділи</h4>
+        <a href="index.html" class="hover:underline">Головна</a>
+        <a href="about.html" class="hover:underline">Про мене</a>
+        <a href="works.html" class="hover:underline">Портфоліо</a>
+        <a href="services.html" class="hover:underline">Послуги</a>
+        <a href="#contacts" class="hover:underline">Контакти</a>
+      </nav>
+
+      <div class="flex flex-col gap-2 text-xs">
+        <h4 class="mb-2 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Контакти</h4>
+        <a href="mailto:hello@example.com" class="hover:underline">hello@example.com</a>
+        <a href="tel:+380000000000" class="hover:underline">+38 (000) 000 00 00</a>
+        <span>Київ, Україна</span>
+      </div>
+
+      <div class="flex flex-col gap-2 text-xs">
+        <h4 class="mb-2 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Соцмережі</h4>
+        <a href="#" class="flex items-center justify-between border border-line px-3 py-2 transition-colors hover:border-ink">Instagram <span aria-hidden="true">↗</span></a>
+        <a href="#" class="flex items-center justify-between border border-line px-3 py-2 transition-colors hover:border-ink">Behance <span aria-hidden="true">↗</span></a>
+        <a href="#" class="flex items-center justify-between border border-line px-3 py-2 transition-colors hover:border-ink">Telegram <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="mx-auto flex w-full max-w-[1200px] flex-wrap justify-between gap-4 border-t border-line px-4 pt-5 text-[11px] text-mute sm:px-6">
+      <span>© 2026 Veronika Nysynets. Усі права захищено.</span>
+       
+    </div>
+  </footer>
+
+</body>
+</html>
+
+<script src="js/nav.js"></script>

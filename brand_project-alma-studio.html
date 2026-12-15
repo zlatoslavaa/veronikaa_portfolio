@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alma Studio — Айдентика студії — Veronika Nysynets</title>
+  <meta name="description" content="Айдентика творчої студії Alma Studio: графічна мова з акцентом на типографіку, палітра та носії.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: 'var(--paper)',
+            surface: 'var(--surface)',
+            sand: 'var(--sand)',
+            mute: 'var(--mute)',
+            ink: 'var(--ink)',
+            line: 'var(--line)',
+            dim: 'var(--dim)'
+          },
+          fontFamily: {
+            sans: ['Inter', 'Helvetica Neue', 'Arial', 'sans-serif'],
+            head: ['Unbounded', 'Inter', 'sans-serif'],
+            script: ['ALS Script', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-paper font-sans text-sm leading-relaxed text-ink">
+
+  <!-- HEADER -->
+  <header class="site-header sticky top-0 z-50 border-b border-line">
+    <div class="mx-auto flex h-[60px] w-full max-w-[1200px] items-center justify-between gap-6 px-4 sm:px-6 md:h-[72px]">
+
+      <a href="index.html" class="font-script text-[28px] leading-none" aria-label="Veronika Nysynets">
+        Veronika Nysynets
+      </a>
+
+      <nav class="hidden gap-7 text-xs text-mute md:flex" aria-label="Головна навігація">
+        <a href="index.html" class="transition-colors hover:text-ink">Головна</a>
+        <a href="about.html" class="transition-colors hover:text-ink">Про мене</a>
+        <a href="works.html" class="transition-colors hover:text-ink">Портфоліо</a>
+        <a href="services.html" class="transition-colors hover:text-ink">Послуги</a>
+        <a href="#contacts" class="transition-colors hover:text-ink">Контакти</a>
+      </nav>
+
+      <a href="#contacts" class="hidden items-center gap-2.5 border border-ink px-4 py-[11px] text-xs font-medium leading-none transition-colors hover:bg-surface md:inline-flex">
+        Обговорити проєкт <span aria-hidden="true">↗</span>
+      </a>
+
+      <div class="mobile-menu md:hidden">
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="burger-button" aria-label="Відкрити або закрити меню">
+          <span></span>
+          <span></span>
+        </label>
+        <nav class="mobile-nav" aria-label="Мобільна навігація">
+          <a href="index.html" class="mobile-nav-link">Головна</a>
+          <a href="about.html" class="mobile-nav-link">Про мене</a>
+          <a href="works.html" class="mobile-nav-link">Портфоліо</a>
+          <a href="services.html" class="mobile-nav-link">Послуги</a>
+          <a href="#contacts" class="mobile-nav-link">Контакти</a>
+          <a href="#contacts" class="mobile-nav-cta">
+            Обговорити проєкт <span aria-hidden="true">↗</span>
+          </a>
+        </nav>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- PROJECT HEAD -->
+    <section class="py-10 md:pb-12 md:pt-[72px]">
+      <div class="mx-auto grid w-full max-w-[1200px] items-end gap-10 px-4 sm:px-6 md:grid-cols-[1.6fr_1fr]">
+
+        <div>
+          <nav class="mb-6 text-[11px] text-mute" aria-label="Хлібні крихти">
+            <a href="works.html" class="hover:text-ink">Портфоліо</a>
+            <span aria-hidden="true">/</span>
+            <a href="brand.html" class="hover:text-ink">Фірмовий стиль</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-ink">Alma Studio</span>
+          </nav>
+
+          <p class="mb-5 text-[11px] uppercase tracking-[.14em] text-mute before:content-['▪_']">
+            Фірмовий стиль · 2024
+          </p>
+
+          <h1 class="max-w-[900px] font-head text-[clamp(26px,4.2vw,52px)] font-bold leading-[1.12] tracking-[-.03em]">
+            Alma Studio
+            <span class="text-mute">// Айдентика студії</span>
+          </h1>
+
+          <p class="mt-5 max-w-[520px] text-mute">
+            Графічна мова для творчої студії з акцентом на типографіку.
+            Виразні літерні форми та контрастні кольори замість зайвих
+            декоративних елементів.
+          </p>
+        </div>
+
+        <dl class="border border-line bg-surface text-xs">
+          <div class="flex justify-between gap-4 border-b border-line px-4 py-2.5">
+            <dt class="text-mute">Клієнт</dt><dd class="font-medium">Alma Studio</dd>
+          </div>
+          <div class="flex justify-between gap-4 border-b border-line px-4 py-2.5">
+            <dt class="text-mute">Рік</dt><dd class="font-medium">2024</dd>
+          </div>
+          <div class="flex justify-between gap-4 border-b border-line px-4 py-2.5">
+            <dt class="text-mute">Тривалість</dt><dd class="font-medium">5 тижнів</dd>
+          </div>
+          <div class="flex justify-between gap-4 border-b border-line px-4 py-2.5">
+            <dt class="text-mute">Що зроблено</dt><dd class="font-medium">Логотип, айдентика</dd>
+          </div>
+          <div class="flex justify-between gap-4 px-4 py-2.5">
+            <dt class="text-mute">Роль</dt><dd class="font-medium">Дизайн, гайдлайн</dd>
+          </div>
+        </dl>
+
+      </div>
+    </section>
+
+    <!-- COVER IMAGE -->
+    <section class="border-b border-line pb-14 md:pb-20">
+      <div class="mx-auto w-full max-w-[1200px] px-4 sm:px-6">
+        <figure>
+          <div class="aspect-[16/10] w-full overflow-hidden bg-sand">
+            <img
+              src="assets\img\brand\alma-studio\cover.webp"
+              alt="Основний логотип Alma Studio та фірмова типографічна композиція"
+              class="block h-full w-full object-cover"
+              width="1200"
+              height="675"
+              loading="eager"
+              decoding="async"
+            >
+          </div>
+          <figcaption class="mt-3 text-[11px] text-mute">
+            Основний знак і фірмова типографічна композиція
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- TASK / SOLUTION / RESULT -->
+    <section class="border-b border-line py-14 md:py-20">
+      <div class="mx-auto grid w-full max-w-[1200px] gap-10 px-4 sm:px-6 md:grid-cols-3 md:gap-14">
+
+        <div>
+          <h2 class="mb-4 border-b border-ink pb-3 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Завдання</h2>
+          <p class="text-mute">
+            Створити айдентику для творчої студії, яка працює з різними
+            клієнтами й форматами. Стиль мав бути впізнаваним, але
+            достатньо гнучким, щоб не обмежувати саму студію у творчості.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="mb-4 border-b border-ink pb-3 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Рішення</h2>
+          <p class="text-mute">
+            Центром системи стала типографіка: великі літерні форми,
+            нестандартні кернінги та сміливе використання масштабу. Кольори
+            працюють як акценти на нейтральному паперовому тлі, а знак
+            легко перетворюється на візерунок.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="mb-4 border-b border-ink pb-3 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Результат</h2>
+          <p class="text-mute">
+            Студія отримала гнучку графічну мову та набір шаблонів, які
+            легко адаптуються під кожен проєкт, зберігаючи спільний
+            характер і впізнаваність.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PALETTE + TYPOGRAPHY -->
+    <section class="border-b border-line py-14 md:py-20">
+      <div class="mx-auto w-full max-w-[1200px] px-4 sm:px-6">
+
+        <div class="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <h2 class="font-head text-[clamp(24px,3.2vw,34px)] font-bold leading-tight tracking-[-.02em]">
+            Палітра та типографіка
+          </h2>
+          <p class="text-xs text-mute">Основа системи</p>
+        </div>
+
+        <!-- Palette -->
+        <h3 class="mb-4 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Кольори</h3>
+        <div class="mb-12 grid grid-cols-2 border border-line sm:grid-cols-5">
+
+          <div class="border-b border-line sm:border-b-0 sm:border-r">
+            <div class="h-28 md:h-40" style="background:#1a1a1a"></div>
+            <div class="p-3 text-xs"><strong class="block font-medium">Чорнило</strong><span class="text-mute">#1A1A1A</span></div>
+          </div>
+          <div class="border-b border-l border-line sm:border-b-0 sm:border-l-0 sm:border-r">
+            <div class="h-28 md:h-40" style="background:#d6402b"></div>
+            <div class="p-3 text-xs"><strong class="block font-medium">Мак</strong><span class="text-mute">#D6402B</span></div>
+          </div>
+          <div class="border-b border-line sm:border-b-0 sm:border-r">
+            <div class="h-28 md:h-40" style="background:#f2c94c"></div>
+            <div class="p-3 text-xs"><strong class="block font-medium">Лимон</strong><span class="text-mute">#F2C94C</span></div>
+          </div>
+          <div class="border-b border-l border-line sm:border-b-0 sm:border-l-0 sm:border-r">
+            <div class="h-28 md:h-40" style="background:#b8a9d9"></div>
+            <div class="p-3 text-xs"><strong class="block font-medium">Лаванда</strong><span class="text-mute">#B8A9D9</span></div>
+          </div>
+          <div class="col-span-2 border-t border-line sm:col-span-1 sm:border-t-0">
+            <div class="h-28 md:h-40" style="background:#f4efe6"></div>
+            <div class="p-3 text-xs"><strong class="block font-medium">Папір</strong><span class="text-mute">#F4EFE6</span></div>
+          </div>
+
+        </div>
+
+        <!-- Typography -->
+        <h3 class="mb-4 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Шрифти</h3>
+        <div class="grid gap-6 md:grid-cols-2">
+
+          <div class="border border-line bg-surface p-6">
+            <p class="font-head text-[clamp(34px,5vw,60px)] font-bold leading-none tracking-[-.03em]">Aa</p>
+            <p class="mt-5 text-xs font-medium">Unbounded Bold</p>
+            <p class="text-xs text-mute">Назва студії, великі типографічні композиції</p>
+          </div>
+
+          <div class="border border-line bg-surface p-6">
+            <p class="text-[clamp(34px,5vw,60px)] font-normal leading-none tracking-[-.03em]">Aa</p>
+            <p class="mt-5 text-xs font-medium">Inter Regular / Medium</p>
+            <p class="text-xs text-mute">Описи проєктів, комерційні пропозиції, дрібний текст</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="bg-surface py-14 md:py-20">
+      <div class="mx-auto w-full max-w-[1200px] px-4 sm:px-6">
+
+        <div class="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <h2 class="font-head text-[clamp(24px,3.2vw,34px)] font-bold leading-tight tracking-[-.02em]">
+            Айдентика в застосуванні
+          </h2>
+          <p class="text-xs text-mute">6 зображень</p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2">
+
+          <figure class="md:col-span-2">
+            <div class="aspect-[16/9] w-full overflow-hidden bg-sand">
+              <img
+                src="assets\img\brand\alma-studio\poster.webp"
+                alt="Фірмовий типографічний постер Alma Studio"
+                class="block h-full w-full object-cover"
+                width="1200"
+                height="675"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <figcaption class="mt-3 text-[11px] text-mute">Фірмовий постер із літерною композицією</figcaption>
+          </figure>
+
+          <figure>
+            <div class="aspect-[4/3] w-full overflow-hidden bg-sand">
+              <img
+                src="assets\img\brand\alma-studio\logo.webp"
+                alt="Основний логотип Alma Studio та його варіації"
+                class="block h-full w-full object-contain"
+                width="600"
+                height="450"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <figcaption class="mt-3 text-[11px] text-mute">Основний знак і версії</figcaption>
+          </figure>
+
+          <figure>
+            <div class="aspect-[4/3] w-full overflow-hidden bg-sand">
+              <img
+                src="assets\img\brand\alma-studio\business-cards.webp"
+                alt="Фірмові візитки та канцелярія Alma Studio"
+                class="block h-full w-full object-cover"
+                width="600"
+                height="450"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <figcaption class="mt-3 text-[11px] text-mute">Візитки та канцелярія</figcaption>
+          </figure>
+
+          <figure>
+            <div class="aspect-[4/3] w-full overflow-hidden bg-sand">
+              <img
+                src="assets\img\brand\alma-studio\pattern.webp"
+                alt="Фірмовий графічний патерн Alma Studio"
+                class="block h-full w-full object-cover"
+                width="600"
+                height="450"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <figcaption class="mt-3 text-[11px] text-mute">Фірмовий патерн і графічні елементи</figcaption>
+          </figure>
+
+          <figure>
+            <div class="aspect-[4/3] w-full overflow-hidden bg-sand">
+              <img
+                src="assets\img\brand\alma-studio\packaging.webp"
+                alt="Фірмове пакування та поліграфія Alma Studio"
+                class="block h-full w-full object-cover"
+                width="600"
+                height="450"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <figcaption class="mt-3 text-[11px] text-mute">Папки, пакети та пакування для клієнтів</figcaption>
+          </figure>
+
+          <figure class="md:col-span-2">
+            <div class="aspect-[21/9] w-full overflow-hidden bg-sand">
+              <img
+                src="assets\img\brand\alma-studio\social-media.webp"
+                alt="Шаблони дописів і сторіз Alma Studio для соціальних мереж"
+                class="block h-full w-full object-cover"
+                width="1200"
+                height="514"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <figcaption class="mt-3 text-[11px] text-mute">Шаблони публікацій і сторіз</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT NAVIGATION -->
+    <section class="border-b border-line py-10 md:py-14">
+      <div class="mx-auto grid w-full max-w-[1200px] gap-4 px-4 sm:grid-cols-2 sm:px-6">
+
+        <a href="brand_project-nordic-forum.html" class="flex items-center gap-4 border border-line bg-paper p-5 transition-colors hover:border-ink">
+          <span aria-hidden="true">←</span>
+          <span>
+            <span class="mb-1 block text-[11px] text-mute">Попередній проєкт</span>
+            <span class="font-head text-[13px] font-bold leading-snug">Nordic Forum</span>
+          </span>
+        </a>
+
+        <a href="brand.html" class="flex items-center justify-between gap-4 border border-line bg-paper p-5 transition-colors hover:border-ink">
+          <span>
+            <span class="mb-1 block text-[11px] text-mute">Назад до категорії</span>
+            <span class="font-head text-[13px] font-bold leading-snug">Фірмовий стиль</span>
+          </span>
+          <span aria-hidden="true">→</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contacts" class="bg-ink py-16 text-center text-paper md:py-24">
+      <div class="mx-auto flex w-full max-w-[1200px] flex-col items-center px-4 sm:px-6">
+
+        <p class="mb-5 text-[11px] uppercase tracking-[.14em] text-dim before:content-['▪_']">Контакти</p>
+
+        <h2 class="max-w-[900px] font-head text-[clamp(26px,4.4vw,52px)] font-bold leading-[1.1] tracking-[-.03em]">
+          Потрібен фірмовий стиль для <span class="text-dim">вашого бренду?</span>
+        </h2>
+
+        <p class="mb-8 mt-6 max-w-[420px] text-dim">
+          Розкажіть про проєкт — відповім протягом одного робочого дня.
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="services.html#order" class="inline-flex items-center gap-2.5 border border-paper bg-paper px-[22px] py-3.5 text-[13px] font-medium leading-none text-ink transition-colors hover:border-sand hover:bg-sand">
+            Залишити заявку <span aria-hidden="true">→</span>
+          </a>
+          <a href="mailto:hello@example.com" class="inline-flex items-center gap-2.5 border border-[#5c5851] px-[22px] py-3.5 text-[13px] font-medium leading-none text-paper transition-colors hover:border-paper">
+            Написати листа
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-line pb-6 pt-14">
+    <div class="mx-auto grid w-full max-w-[1200px] gap-10 px-4 pb-10 sm:grid-cols-2 sm:px-6 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr]">
+
+      <div>
+        <a href="index.html" class="font-script text-[28px] leading-none">Veronika Nysynets</a>
+        <p class="mt-3 max-w-[280px] text-xs text-mute">
+          Графічний дизайн для брендів, які цінують ясність і характер.
+        </p>
+      </div>
+
+      <nav class="flex flex-col gap-2 text-xs" aria-label="Розділи">
+        <h4 class="mb-2 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Розділи</h4>
+        <a href="index.html" class="hover:underline">Головна</a>
+        <a href="about.html" class="hover:underline">Про мене</a>
+        <a href="works.html" class="hover:underline">Портфоліо</a>
+        <a href="services.html" class="hover:underline">Послуги</a>
+        <a href="#contacts" class="hover:underline">Контакти</a>
+      </nav>
+
+      <div class="flex flex-col gap-2 text-xs">
+        <h4 class="mb-2 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Контакти</h4>
+        <a href="mailto:hello@example.com" class="hover:underline">hello@example.com</a>
+        <a href="tel:+380000000000" class="hover:underline">+38 (000) 000 00 00</a>
+        <span>Київ, Україна</span>
+      </div>
+
+      <div class="flex flex-col gap-2 text-xs">
+        <h4 class="mb-2 text-[11px] font-medium uppercase tracking-[.12em] text-mute">Соцмережі</h4>
+        <a href="#" class="flex items-center justify-between border border-line px-3 py-2 transition-colors hover:border-ink">Instagram <span aria-hidden="true">↗</span></a>
+        <a href="#" class="flex items-center justify-between border border-line px-3 py-2 transition-colors hover:border-ink">Behance <span aria-hidden="true">↗</span></a>
+        <a href="#" class="flex items-center justify-between border border-line px-3 py-2 transition-colors hover:border-ink">Telegram <span aria-hidden="true">↗</span></a>
+      </div>
+
+    </div>
+
+    <div class="mx-auto flex w-full max-w-[1200px] flex-wrap justify-between gap-4 border-t border-line px-4 pt-5 text-[11px] text-mute sm:px-6">
+      <span>© 2026 Veronika Nysynets. Усі права захищено.</span>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>
+
+
+<script src="js/nav.js"></script>
